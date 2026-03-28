@@ -14,6 +14,8 @@ You have been provided with these database models and migrations, as well as the
 
     Please consider that the file may contain several thousand lines.
 
+dasdsadsa
+
 ## AI Usage
 
 You are expected and encouraged to use AI tools throughout this challenge to read or write code, or to evaluate ideas. However, you **must** deliver a detailed log of everything you used (prompts, tools, rules, configurations, etc.). If you use an AI assistant, consider whether it offers any built-in feature that could help you generate this log.
